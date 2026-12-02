@@ -1,0 +1,20 @@
+{
+  "name": "Fairmont Austin",
+  "category": null,
+  "address": "101 Red River St, Austin, TX 78701",
+  "rating": 4.6,
+  "reviewsCount": 7499,
+  "contactFound": true,
+  "_contact": {
+    "emails": [
+      "austin@fairmont.com",
+      "aus.concierge@fairmont.com"
+    ],
+    "phones": [
+      "+18882407773",
+      "+15126002000",
+      "+18002577544",
+      "63217742"
+    ]
+  }
+}
