@@ -169,7 +169,7 @@ Hotels open, rebrand and change hands constantly. Run this Actor on a monthly sc
 
 ## Support
 
-Questions, hotel-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, hotel-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
